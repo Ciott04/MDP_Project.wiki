@@ -1,4 +1,4 @@
-# Architettura
+# Architettura e responsabilità
 Il progetto segue un'**architettura a strati** con quattro package distinti, ognuno con responsabilità ben definite e dipendenze unidirezionali:
 
 ```text
