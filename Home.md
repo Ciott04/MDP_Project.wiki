@@ -10,3 +10,4 @@ Il giocatore sceglie il proprio eroe tra due classi — Guerriero o Arciere — 
 * [**Classi e interfacce**](https://github.com/Ciott04/MDP_Project/wiki/Classi-e-interfacce)
 * [**Persistenza dei dati**](https://github.com/Ciott04/MDP_Project/wiki/Persistenza-dei-dati)
 * [**Estendibilità e nuove funzionalità**](https://github.com/Ciott04/MDP_Project/wiki/Estendibilit%C3%A0-e-nuove-funzionalit%C3%A0)
+* [**Strumenti AI**](https://github.com/Ciott04/MDP_Project/wiki/Strumenti-AI)
