@@ -6,3 +6,4 @@ Il giocatore sceglie il proprio eroe tra due classi — Guerriero o Arciere — 
 
 # Indice Wiki
 * [**Funzionalità del gioco**](https://github.com/Ciott04/MDP_Project/wiki/Funzionalit%C3%A0-del-gioco)
+* [**Architettura**](URL)
